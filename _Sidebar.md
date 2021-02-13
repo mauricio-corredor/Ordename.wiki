@@ -4,9 +4,9 @@
 * [Modelo conceptual unificado](Modelo-Conceptual-unificado)
 
 #### Historias de usuario
-* Historias de usuario Ricardo
-* Historias de usuario Mauricio
-* Listado de historias de usuario
+* [Historias de usuario Ricardo](Historias-de-usuario-Ricardo)
+* [Historias de usuario Mauricio](Historias-de-usuario-Mauricio)
+* [Listado de historias de usuario](Listado-de-historias-de-usuario)
 
 #### Diseño
 * Diseño ULM de la solución
