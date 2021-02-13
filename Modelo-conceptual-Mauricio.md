@@ -1,1 +1,1 @@
-#### Modelo conceptual de Mauricio
+#### Modelo conceptual Mauricio
