@@ -1,0 +1,1 @@
+El propósito de esta actividad es elaborar el esquema de documentación del proyecto en la Wiki del repositorio en Github. A partir de este esquema, los integrantes del equipo podrán ir diligenciando cada espacio en la medida que van avanzando en las actividades del proyecto. 
