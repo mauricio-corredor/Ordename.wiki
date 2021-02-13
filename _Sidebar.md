@@ -1,7 +1,7 @@
 #### Modelo conceptual
 * [Modelo conceptual Ricardo](Modelo-conceptual-Ricardo)
 * [Modelo conceptual Mauricio](Modelo-conceptual-Mauricio)
-* [Modelo conceptual unificado] (Modelo-Conceptual-unificado)
+* [Modelo conceptual unificado](Modelo-Conceptual-unificado)
 
 #### Historias de usuario
 * Historias de usuario Ricardo
